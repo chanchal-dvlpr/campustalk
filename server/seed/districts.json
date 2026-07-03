@@ -1,0 +1,3677 @@
+[
+  {
+    "name": "Anantapur",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Chittoor",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "East Godavari",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Guntur",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Krishna",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Kurnool",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Prakasam",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Srikakulam",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Sri Potti Sriramulu Nellore",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Visakhapatnam",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Vizianagaram",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "West Godavari",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "YSR Kadapa",
+    "stateCode": "AP",
+    "isActive": true
+  },
+  {
+    "name": "Anjaw",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Changlang",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Dibang Valley",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "East Kameng",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "East Siang",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Kamle",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Kra Daadi",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Kurung Kumey",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Lepa Rada",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Lohit",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Longding",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Lower Dibang Valley",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Lower Siang",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Lower Subansiri",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Namsai",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Pakke Kessang",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Papum Pare",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Shi Yomi",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Siang",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Tawang",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Tirap",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Upper Siang",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Upper Subansiri",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "West Kameng",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "West Siang",
+    "stateCode": "AR",
+    "isActive": true
+  },
+  {
+    "name": "Baksa",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Barpeta",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Biswanath",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Bongaigaon",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Cachar",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Charaideo",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Chirang",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Darrang",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Dhemaji",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Dhubri",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Dibrugarh",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Dima Hasao",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Goalpara",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Golaghat",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Hailakandi",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Hojai",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Jorhat",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Kamrup",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Kamrup Metropolitan",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Karbi Anglong",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Karimganj",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Kokrajhar",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Lakhimpur",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Majuli",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Morigaon",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Nagaon",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Nalbari",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Sivasagar",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Sonitpur",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "South Salmara-Mankachar",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Tinsukia",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Udalguri",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "West Karbi Anglong",
+    "stateCode": "AS",
+    "isActive": true
+  },
+  {
+    "name": "Araria",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Arwal",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Aurangabad",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Banka",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Begusarai",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Bhagalpur",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Bhojpur",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Buxar",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Darbhanga",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "East Champaran",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Gaya",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Gopalganj",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Jamui",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Jehanabad",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Kaimur",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Katihar",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Khagaria",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Kishanganj",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Lakhisarai",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Madhepura",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Madhubani",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Munger",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Muzaffarpur",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Nalanda",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Nawada",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Patna",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Purnia",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Rohtas",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Saharsa",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Samastipur",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Saran",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Sheikhpura",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Sheohar",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Sitamarhi",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Siwan",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Supaul",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Vaishali",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "West Champaran",
+    "stateCode": "BR",
+    "isActive": true
+  },
+  {
+    "name": "Balod",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Baloda Bazar",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Balrampur",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Bastar",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Bemetara",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Bijapur",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Bilaspur",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Dantewada",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Dhamtari",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Durg",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Gariaband",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Gaurela-Pendra-Marwahi",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Janjgir-Champa",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Jashpur",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Kabirdham",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Kanker",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Kondagaon",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Korba",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Koriya",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Mahasamund",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Mungeli",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Narayanpur",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Raigarh",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Raipur",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Rajnandgaon",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Sukma",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Surajpur",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "Surguja",
+    "stateCode": "CG",
+    "isActive": true
+  },
+  {
+    "name": "North Goa",
+    "stateCode": "GA",
+    "isActive": true
+  },
+  {
+    "name": "South Goa",
+    "stateCode": "GA",
+    "isActive": true
+  },
+  {
+    "name": "Ahmedabad",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Amreli",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Anand",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Aravalli",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Banaskantha",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Bharuch",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Bhavnagar",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Botad",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Dahod",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Dang",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Devbhumi Dwarka",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Gandhinagar",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Gir Somnath",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Jamnagar",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Junagadh",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Kheda",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Kutch",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Mahisagar",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Mehsana",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Morbi",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Narmada",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Navsari",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Panchmahal",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Patan",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Porbandar",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Rajkot",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Sabarkantha",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Surat",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Surendranagar",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Tapi",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Vadodara",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Valsad",
+    "stateCode": "GJ",
+    "isActive": true
+  },
+  {
+    "name": "Ambala",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Bhiwani",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Charkhi Dadri",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Faridabad",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Fatehabad",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Gurugram",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Hisar",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Jhajjar",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Jind",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Kaithal",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Karnal",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Kurukshetra",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Mahendragarh",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Nuh",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Palwal",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Panchkula",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Panipat",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Rewari",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Rohtak",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Sirsa",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Sonipat",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Yamunanagar",
+    "stateCode": "HR",
+    "isActive": true
+  },
+  {
+    "name": "Bilaspur",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Chamba",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Hamirpur",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Kangra",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Kinnaur",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Kullu",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Lahaul and Spiti",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Mandi",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Shimla",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Sirmaur",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Solan",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Una",
+    "stateCode": "HP",
+    "isActive": true
+  },
+  {
+    "name": "Bokaro",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Chatra",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Deoghar",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Dhanbad",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Dumka",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "East Singhbhum",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Garhwa",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Giridih",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Godda",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Gumla",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Hazaribagh",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Jamtara",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Khunti",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Koderma",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Latehar",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Lohardaga",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Pakur",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Palamu",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Ramgarh",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Ranchi",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Sahibganj",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Seraikela Kharsawan",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Simdega",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "West Singhbhum",
+    "stateCode": "JH",
+    "isActive": true
+  },
+  {
+    "name": "Bagalkot",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Ballari",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Belagavi",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Bengaluru Rural",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Bengaluru Urban",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Bidar",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Chamarajanagar",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Chikkaballapur",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Chikkamagaluru",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Chitradurga",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Dakshina Kannada",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Davanagere",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Dharwad",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Gadag",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Hassan",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Haveri",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Kalaburagi",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Kodagu",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Kolar",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Koppal",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Mandya",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Mysuru",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Raichur",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Ramanagara",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Shivamogga",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Tumakuru",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Udupi",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Uttara Kannada",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Vijayapura",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Yadgir",
+    "stateCode": "KA",
+    "isActive": true
+  },
+  {
+    "name": "Alappuzha",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Ernakulam",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Idukki",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Kannur",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Kasaragod",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Kollam",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Kottayam",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Kozhikode",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Malappuram",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Palakkad",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Pathanamthitta",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Thiruvananthapuram",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Trissur",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Wayanad",
+    "stateCode": "KL",
+    "isActive": true
+  },
+  {
+    "name": "Agar Malwa",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Alirajpur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Anuppur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Ashoknagar",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Balaghat",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Barwani",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Betul",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Bhind",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Bhopal",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Burhanpur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Chhatarpur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Chhindwara",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Damoh",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Datia",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Dewas",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Dhar",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Dindori",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Guna",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Gwalior",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Harda",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Hoshangabad",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Indore",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Jabalpur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Jhabua",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Katni",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Khandwa",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Khargone",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Mandla",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Mandsaur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Morena",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Narsinghpur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Neemuch",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Panna",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Raisen",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Rajgarh",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Ratlam",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Rewa",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Sagar",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Satna",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Sehore",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Seoni",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Shahdol",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Shajapur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Sheopur",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Shivpuri",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Sidhi",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Singrauli",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Tikamgarh",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Ujjain",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Umaria",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Vidisha",
+    "stateCode": "MP",
+    "isActive": true
+  },
+  {
+    "name": "Ahmednagar",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Akola",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Amravati",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Aurangabad",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Beed",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Bhandara",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Buldhana",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Chandrapur",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Dhule",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Gadchiroli",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Gondia",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Hingoli",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Jalgaon",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Jalna",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Kolhapur",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Latur",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Mumbai City",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Mumbai Suburban",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Nagpur",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Nanded",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Nandurbar",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Nashik",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Osmanabad",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Palghar",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Parbhani",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Pune",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Raigad",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Ratnagiri",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Sangli",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Satara",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Sindhudurg",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Solapur",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Thane",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Wardha",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Washim",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Yavatmal",
+    "stateCode": "MH",
+    "isActive": true
+  },
+  {
+    "name": "Bishnupur",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Chandel",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Churachandpur",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Imphal East",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Imphal West",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Jiribam",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Kakching",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Kamjong",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Kangpokpi",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Noney",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Pherzawl",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Senapati",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Tamenglong",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Tengnoupal",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "Ukhrul",
+    "stateCode": "MN",
+    "isActive": true
+  },
+  {
+    "name": "East Garo Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "East Jaintia Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "East Khasi Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "North Garo Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "Ri Bhoi",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "South Garo Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "South West Garo Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "South West Khasi Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "West Garo Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "West Jaintia Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "West Khasi Hills",
+    "stateCode": "ML",
+    "isActive": true
+  },
+  {
+    "name": "Aizawl",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Champhai",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Hnahthial",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Khawzawl",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Kolasib",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Lawngtlai",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Lunglei",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Mamit",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Saiha",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Saitual",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Serchhip",
+    "stateCode": "MZ",
+    "isActive": true
+  },
+  {
+    "name": "Dimapur",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Kiphire",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Kohima",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Longleng",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Mokokchung",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Mon",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Noklak",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Peren",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Phek",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Tuensang",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Wokha",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Zunheboto",
+    "stateCode": "NL",
+    "isActive": true
+  },
+  {
+    "name": "Angul",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Balangir",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Balasore",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Bargarh",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Bhadrak",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Baudh",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Cuttack",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Deogarh",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Dhenkanal",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Gajapati",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Ganjapur",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Jagatsinghpur",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Jajpur",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Jharsuguda",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Kalahandi",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Kandhamal",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Kendrapara",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Kendujhar",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Khordha",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Koraput",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Malkangiri",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Mayurbhanj",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Nabarangpur",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Nayagarh",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Nuapada",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Puri",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Rayagada",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Sambalpur",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Subarnapur",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Sundargarh",
+    "stateCode": "OD",
+    "isActive": true
+  },
+  {
+    "name": "Amritsar",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Barnala",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Bathinda",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Faridkot",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Fatehgarh Sahib",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Fazilka",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Ferozepur",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Gurdaspur",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Hoshiarpur",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Jalandhar",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Kapurthala",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Ludhiana",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Malerkotla",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Mansa",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Moga",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Muktsar",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Pathankot",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Patiala",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Rupnagar",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Sahibzada Ajit Singh Nagar",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Sangrur",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Shahid Bhagat Singh Nagar",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Tarn Taran",
+    "stateCode": "PB",
+    "isActive": true
+  },
+  {
+    "name": "Ajmer",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Alwar",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Banswara",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Baran",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Barmer",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Bharatpur",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Bhilwara",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Bikaner",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Bundi",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Chittorgarh",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Churu",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Dausa",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Dholpur",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Dungarpur",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Hanumangarh",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Jaipur",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Jaisalmer",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Jalore",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Jhalawar",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Jhunjhunu",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Jodhpur",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Karauli",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Kota",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Nagaur",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Pali",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Pratapgarh",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Rajsamand",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Sawai Madhopur",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Sikar",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Sirohi",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Sri Ganganagar",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Tonk",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "Udaipur",
+    "stateCode": "RJ",
+    "isActive": true
+  },
+  {
+    "name": "East Sikkim",
+    "stateCode": "SK",
+    "isActive": true
+  },
+  {
+    "name": "North Sikkim",
+    "stateCode": "SK",
+    "isActive": true
+  },
+  {
+    "name": "South Sikkim",
+    "stateCode": "SK",
+    "isActive": true
+  },
+  {
+    "name": "West Sikkim",
+    "stateCode": "SK",
+    "isActive": true
+  },
+  {
+    "name": "Ariyalur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Chengalpattu",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Chennai",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Coimbatore",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Cuddalore",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Dharmapuri",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Dindigul",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Erode",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Kallakurichi",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Kanchipuram",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Kanyakumari",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Karur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Krishnagiri",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Madurai",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Mayiladuthurai",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Nagapattinam",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Namakkal",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Nilgiris",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Perambalur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Pudukkottai",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Ramanathapuram",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Ranipet",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Salem",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Sivaganga",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Tenkasi",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Thanjavur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Theni",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Thoothukudi",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Tiruchirappalli",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Tirunelveli",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Tirupathur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Tiruppur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Tuvallur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Tiruvannamalai",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Tiruvarur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Vellore",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Viluppur",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Virudhunagar",
+    "stateCode": "TN",
+    "isActive": true
+  },
+  {
+    "name": "Adilabad",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Bhadradri Kothagudem",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Hyderabad",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Jagtial",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Jangaon",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Jayashankar Bhupalpally",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Jogulamba Gadwal",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Kamareddy",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Karimnagar",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Khammam",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Kumuram Bheem",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Mahabubabad",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Mahabubnagar",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Mancherial",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Medak",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Medchal-Malkajgiri",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Mulugu",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Nagarkurnool",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Nalgonda",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Narayanpet",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Nirmal",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Nizamabad",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Peddapalli",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Rajanna Sircilla",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Rangareddy",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Sangareddy",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Siddipet",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Suryapet",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Vikarabad",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Wanaparthy",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Warangal Rural",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Warangal Urban",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Yadadri Bhuvanagiri",
+    "stateCode": "TG",
+    "isActive": true
+  },
+  {
+    "name": "Dhalai",
+    "stateCode": "TR",
+    "isActive": true
+  },
+  {
+    "name": "Gomati",
+    "stateCode": "TR",
+    "isActive": true
+  },
+  {
+    "name": "Khowai",
+    "stateCode": "TR",
+    "isActive": true
+  },
+  {
+    "name": "North Tripura",
+    "stateCode": "TR",
+    "isActive": true
+  },
+  {
+    "name": "Sepahijala",
+    "stateCode": "TR",
+    "isActive": true
+  },
+  {
+    "name": "South Tripura",
+    "stateCode": "TR",
+    "isActive": true
+  },
+  {
+    "name": "Unakoti",
+    "stateCode": "TR",
+    "isActive": true
+  },
+  {
+    "name": "West Tripura",
+    "stateCode": "TR",
+    "isActive": true
+  },
+  {
+    "name": "Agra",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Aligarh",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Prayagraj",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Ambedkar Nagar",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Amethi",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Amroha",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Auraiya",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Azamgarh",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Baghpat",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Bahraich",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Ballia",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Balrampur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Banda",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Barabanki",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Bareilly",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Basti",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Bhadohi",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Bijnor",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Budaun",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Bulandshahr",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Chandauli",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Chitrakoot",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Deoria",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Etah",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Etawah",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Ayodhya",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Farrukhabad",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Fatehpur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Firozabad",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Gautam Buddha Nagar",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Ghaziabad",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Ghazipur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Gonda",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Gorakhpur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Hamirpur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Hapur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Hardoi",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Hathras",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Jalaun",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Jaunpur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Jhansi",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Kannauj",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Kanpur Dehat",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Kanpur Nagar",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Kasganj",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Kaushambi",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Kushinagar",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Lakhimpur Kheri",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Lalitpur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Lucknow",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Maharajganj",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Mahoba",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Mainpuri",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Mathura",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Mau",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Meerut",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Mirzapur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Moradabad",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Muzaffarnagar",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Pilibhit",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Pratapgarh",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Raebareli",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Rampur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Saharanpur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Sambhal",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Sant Kabir Nagar",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Shahjahanpur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Shamli",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Shravasti",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Siddharthnagar",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Sitapur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Sonbhadra",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Sultanpur",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Unnao",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Varanasi",
+    "stateCode": "UP",
+    "isActive": true
+  },
+  {
+    "name": "Almora",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Bageshwar",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Chamoli",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Champawat",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Dehradun",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Haridwar",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Nainital",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Pauri Garhwal",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Pithoragarh",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Rudraprayag",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Tehri Garhwal",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Udham Singh Nagar",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Uttarkashi",
+    "stateCode": "UK",
+    "isActive": true
+  },
+  {
+    "name": "Alipurduar",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Bankura",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Birbhum",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Cooch Behar",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Dakshin Dinajpur",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Darjeeling",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Hooghly",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Howrah",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Jalpaiguri",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Jhargram",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Kalimpong",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Kolkata",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Malda",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Murshidabad",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Nadia",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "North 24 Parganas",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Paschim Bardhaman",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Paschim Medinipur",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Purba Bardhaman",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Purba Medinipur",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Purulia",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "South 24 Parganas",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Uttar Dinajpur",
+    "stateCode": "WB",
+    "isActive": true
+  },
+  {
+    "name": "Nicobar",
+    "stateCode": "AN",
+    "isActive": true
+  },
+  {
+    "name": "North and Middle Andaman",
+    "stateCode": "AN",
+    "isActive": true
+  },
+  {
+    "name": "South Andaman",
+    "stateCode": "AN",
+    "isActive": true
+  },
+  {
+    "name": "Chandigarh",
+    "stateCode": "CH",
+    "isActive": true
+  },
+  {
+    "name": "Dadra and Nagar Haveli",
+    "stateCode": "DN",
+    "isActive": true
+  },
+  {
+    "name": "Daman",
+    "stateCode": "DN",
+    "isActive": true
+  },
+  {
+    "name": "Diu",
+    "stateCode": "DN",
+    "isActive": true
+  },
+  {
+    "name": "Central Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "East Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "New Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "North Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "North East Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "North West Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "Shahdara",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "South Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "South East Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "South West Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "West Delhi",
+    "stateCode": "DL",
+    "isActive": true
+  },
+  {
+    "name": "Anantnag",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Bandipora",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Baramulla",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Budgam",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Doda",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Ganderbal",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Jammu",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Kathua",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Kishtwar",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Kulgam",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Kupwara",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Mambu",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Poonch",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Pulwama",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Rajouri",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Ramban",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Reasi",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Samba",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Shopian",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Srinagar",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Udhampur",
+    "stateCode": "JK",
+    "isActive": true
+  },
+  {
+    "name": "Kargil",
+    "stateCode": "LA",
+    "isActive": true
+  },
+  {
+    "name": "Leh",
+    "stateCode": "LA",
+    "isActive": true
+  },
+  {
+    "name": "Lakshadweep",
+    "stateCode": "LD",
+    "isActive": true
+  },
+  {
+    "name": "Karaikal",
+    "stateCode": "PY",
+    "isActive": true
+  },
+  {
+    "name": "Mahe",
+    "stateCode": "PY",
+    "isActive": true
+  },
+  {
+    "name": "Puducherry",
+    "stateCode": "PY",
+    "isActive": true
+  },
+  {
+    "name": "Yanam",
+    "stateCode": "PY",
+    "isActive": true
+  }
+]
